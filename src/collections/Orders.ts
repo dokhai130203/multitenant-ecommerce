@@ -49,4 +49,10 @@ export const Orders: CollectionConfig = {
             },
         },
     ],
+    indexes: [
+        {
+            fields: ["stripeCheckoutSessionId", "product"],
+            unique: true,
+        }
+    ]
 };
